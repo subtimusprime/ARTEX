@@ -1,0 +1,9 @@
+[package]
+name = "artex-egress-proxy-bin"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+
+[[bin]]
+name = "artex-egress-proxy"
+path = "src/main.rs"

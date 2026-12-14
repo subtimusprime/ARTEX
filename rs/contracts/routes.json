@@ -1,0 +1,2332 @@
+{
+  "count": 330,
+  "public_routes_check_missing": [],
+  "routes": [
+    {
+      "auth": "Authenticated",
+      "handler": "s.setActive",
+      "method": "POST",
+      "path": "/api/active",
+      "source": "server/server.go:941"
+    },
+    {
+      "auth": "Authenticated",
+      "handler": "s.pgListAgents",
+      "method": "GET",
+      "path": "/api/agents",
+      "source": "server/server.go:1064"
+    },
+    {
+      "auth": "Authenticated",
+      "handler": "s.pgCreateAgent",
+      "method": "POST",
+      "path": "/api/agents",
+      "source": "server/server.go:1065"
+    },
+    {
+      "auth": "Authenticated",
+      "handler": "s.pgDeleteAgent",
+      "method": "DELETE",
+      "path": "/api/agents/{key}",
+      "source": "server/server.go:1068"
+    },
+    {
+      "auth": "Authenticated",
+      "handler": "s.pgGetAgent",
+      "method": "GET",
+      "path": "/api/agents/{key}",
+      "source": "server/server.go:1066"
+    },
+    {
+      "auth": "Authenticated",
+      "handler": "s.pgUpdateAgent",
+      "method": "PATCH",
+      "path": "/api/agents/{key}",
+      "source": "server/server.go:1067"
+    },
+    {
+      "auth": "Authenticated",
+      "handler": "s.pgSaveAgentConfig",
+      "method": "PUT",
+      "path": "/api/agents/{key}/config",
+      "source": "server/server.go:1069"
+    },
+    {
+      "auth": "Authenticated",
+      "handler": "s.pgSavePrompt",
+      "method": "PUT",
+      "path": "/api/agents/{key}/prompt",
+      "source": "server/server.go:1070"
+    },
+    {
+      "auth": "Authenticated",
+      "handler": "s.pgPreviewPrompt",
+      "method": "POST",
+      "path": "/api/agents/{key}/prompt/preview",
+      "source": "server/server.go:1082"
+    },
+    {
+      "auth": "Authenticated",
+      "handler": "s.pgResetPrompt",
+      "method": "POST",
+      "path": "/api/agents/{key}/prompt/reset",
+      "source": "server/server.go:1071"
+    },
+    {
+      "auth": "Authenticated",
+      "handler": "s.pgListPromptVersions",
+      "method": "GET",
+      "path": "/api/agents/{key}/prompts",
+      "source": "server/server.go:1080"
+    },
+    {
+      "auth": "Authenticated",
+      "handler": "s.pgListTriggers",
+      "method": "GET",
+      "path": "/api/agents/{key}/triggers",
+      "source": "server/server.go:1076"
+    },
+    {
+      "auth": "Authenticated",
+      "handler": "s.pgCreateTrigger",
+      "method": "POST",
+      "path": "/api/agents/{key}/triggers",
+      "source": "server/server.go:1077"
+    },
+    {
+      "auth": "Authenticated",
+      "handler": "s.pgPromptVars",
+      "method": "GET",
+      "path": "/api/agents/{key}/variables",
+      "source": "server/server.go:1081"
+    },
+    {
+      "auth": "Authenticated",
+      "handler": "s.pgGetAgentVisibility",
+      "method": "GET",
+      "path": "/api/agents/{key}/visibility",
+      "source": "server/server.go:1083"
+    },
+    {
+      "auth": "Authenticated",
+      "handler": "s.pgSetAgentVisibility",
+      "method": "PUT",
+      "path": "/api/agents/{key}/visibility",
+      "source": "server/server.go:1084"
+    },
+    {
+      "auth": "Authenticated",
+      "handler": "s.pgSaveWrapup",
+      "method": "PUT",
+      "path": "/api/agents/{key}/wrapup",
+      "source": "server/server.go:1072"
+    },
+    {
+      "auth": "Authenticated",
+      "handler": "s.pgResetWrapup",
+      "method": "POST",
+      "path": "/api/agents/{key}/wrapup/reset",
+      "source": "server/server.go:1073"
+    },
+    {
+      "auth": "Authenticated",
+      "handler": "s.pgSaveTaskTimeoutWrapup",
+      "method": "PUT",
+      "path": "/api/agents/{key}/wrapup/task-timeout",
+      "source": "server/server.go:1074"
+    },
+    {
+      "auth": "Authenticated",
+      "handler": "s.pgResetTaskTimeoutWrapup",
+      "method": "POST",
+      "path": "/api/agents/{key}/wrapup/task-timeout/reset",
+      "source": "server/server.go:1075"
+    },
+    {
+      "auth": "Authenticated",
+      "handler": "s.assetInterceptListRules",
+      "method": "GET",
+      "path": "/api/asset-intercept/rules",
+      "source": "server/server.go:1170"
+    },
+    {
+      "auth": "Authenticated",
+      "handler": "s.assetInterceptCreateRule",
+      "method": "POST",
+      "path": "/api/asset-intercept/rules",
+      "source": "server/server.go:1171"
+    },
+    {
+      "auth": "Authenticated",
+      "handler": "s.assetInterceptDeleteRule",
+      "method": "DELETE",
+      "path": "/api/asset-intercept/rules/{id}",
+      "source": "server/server.go:1173"
+    },
+    {
+      "auth": "Authenticated",
+      "handler": "s.assetInterceptUpdateRule",
+      "method": "PUT",
+      "path": "/api/asset-intercept/rules/{id}",
+      "source": "server/server.go:1172"
+    },
+    {
+      "auth": "Authenticated",
+      "handler": "s.assetInterceptToggleRule",
+      "method": "POST",
+      "path": "/api/asset-intercept/rules/{id}/toggle",
+      "source": "server/server.go:1174"
+    },
+    {
+      "auth": "Authenticated",
+      "handler": "s.deleteAssets",
+      "method": "DELETE",
+      "path": "/api/assets",
+      "source": "server/server.go:952"
+    },
+    {
+      "auth": "Authenticated",
+      "handler": "s.listAssets",
+      "method": "GET",
+      "path": "/api/assets",
+      "source": "server/server.go:949"
+    },
+    {
+      "auth": "Authenticated",
+      "handler": "s.insertAssets",
+      "method": "POST",
+      "path": "/api/assets",
+      "source": "server/server.go:951"
+    },
+    {
+      "auth": "Authenticated",
+      "handler": "s.assetCounts",
+      "method": "GET",
+      "path": "/api/assets/counts",
+      "source": "server/server.go:950"
+    },
+    {
+      "auth": "Authenticated",
+      "handler": "s.getAudit",
+      "method": "GET",
+      "path": "/api/audit",
+      "source": "server/server.go:993"
+    },
+    {
+      "auth": "Public",
+      "handler": "s.authChangePassword",
+      "method": "POST",
+      "path": "/api/auth/change-password",
+      "source": "server/server.go:851"
+    },
+    {
+      "auth": "Public",
+      "handler": "s.authInit",
+      "method": "POST",
+      "path": "/api/auth/init",
+      "source": "server/server.go:849"
+    },
+    {
+      "auth": "Public",
+      "handler": "s.authLogin",
+      "method": "POST",
+      "path": "/api/auth/login",
+      "source": "server/server.go:850"
+    },
+    {
+      "auth": "Public",
+      "handler": "s.authLogout",
+      "method": "POST",
+      "path": "/api/auth/logout",
+      "source": "server/server.go:852"
+    },
+    {
+      "auth": "Public",
+      "handler": "s.authStatus",
+      "method": "GET",
+      "path": "/api/auth/status",
+      "source": "server/server.go:848"
+    },
+    {
+      "auth": "Authenticated",
+      "handler": "s.browserControl",
+      "method": "POST",
+      "path": "/api/browser/control",
+      "source": "server/sharedbrowser_api.go:29"
+    },
+    {
+      "auth": "Authenticated",
+      "handler": "s.browserInput",
+      "method": "POST",
+      "path": "/api/browser/input",
+      "source": "server/sharedbrowser_api.go:30"
+    },
+    {
+      "auth": "Authenticated",
+      "handler": "s.browserStart",
+      "method": "POST",
+      "path": "/api/browser/start",
+      "source": "server/sharedbrowser_api.go:28"
+    },
+    {
+      "auth": "Authenticated",
+      "handler": "s.browserStatus",
+      "method": "GET",
+      "path": "/api/browser/status",
+      "source": "server/sharedbrowser_api.go:26"
+    },
+    {
+      "auth": "Authenticated",
+      "handler": "s.browserStream",
+      "method": "GET",
+      "path": "/api/browser/stream",
+      "source": "server/sharedbrowser_api.go:27"
+    },
+    {
+      "auth": "Authenticated",
+      "handler": "s.chat",
+      "method": "POST",
+      "path": "/api/chat",
+      "source": "server/server.go:1042"
+    },
+    {
+      "auth": "Authenticated",
+      "handler": "s.chatBridgeList",
+      "method": "GET",
+      "path": "/api/chat-bridges",
+      "source": "server/server.go:1035"
+    },
+    {
+      "auth": "Authenticated",
+      "handler": "s.chatBridgeSave",
+      "method": "PUT",
+      "path": "/api/chat-bridges/{kind}",
+      "source": "server/server.go:1036"
+    },
+    {
+      "auth": "Authenticated",
+      "handler": "s.chatBridgeTest",
+      "method": "POST",
+      "path": "/api/chat-bridges/{kind}/test",
+      "source": "server/server.go:1037"
+    },
+    {
+      "auth": "Authenticated",
+      "handler": "s.searchChatMentions",
+      "method": "GET",
+      "path": "/api/chat/mentions",
+      "source": "server/server.go:1041"
+    },
+    {
+      "auth": "Authenticated",
+      "handler": "s.chatUpload",
+      "method": "POST",
+      "path": "/api/chat/upload",
+      "source": "server/server.go:1043"
+    },
+    {
+      "auth": "Authenticated",
+      "handler": "s.pgListCommands",
+      "method": "GET",
+      "path": "/api/commands",
+      "source": "server/server.go:1008"
+    },
+    {
+      "auth": "Authenticated",
+      "handler": "s.pgToolStats",
+      "method": "GET",
+      "path": "/api/commands/stats",
+      "source": "server/server.go:1009"
+    },
+    {
+      "auth": "Authenticated",
+      "handler": "s.listCompanies",
+      "method": "GET",
+      "path": "/api/companies",
+      "source": "server/server.go:955"
+    },
+    {
+      "auth": "Authenticated",
+      "handler": "s.createCompany",
+      "method": "POST",
+      "path": "/api/companies",
+      "source": "server/server.go:956"
+    },
+    {
+      "auth": "Authenticated",
+      "handler": "s.reattribute",
+      "method": "POST",
+      "path": "/api/companies/reattribute",
+      "source": "server/server.go:960"
+    },
+    {
+      "auth": "Authenticated",
+      "handler": "s.deleteCompany",
+      "method": "DELETE",
+      "path": "/api/companies/{id}",
+      "source": "server/server.go:958"
+    },
+    {
+      "auth": "Authenticated",
+      "handler": "s.getCompany",
+      "method": "GET",
+      "path": "/api/companies/{id}",
+      "source": "server/server.go:957"
+    },
+    {
+      "auth": "Authenticated",
+      "handler": "s.addCompanyScope",
+      "method": "POST",
+      "path": "/api/companies/{id}/scope",
+      "source": "server/server.go:959"
+    },
+    {
+      "auth": "Authenticated",
+      "handler": "s.pgListConversations",
+      "method": "GET",
+      "path": "/api/conversations",
+      "source": "server/server.go:1051"
+    },
+    {
+      "auth": "Authenticated",
+      "handler": "s.pgCreateConversation",
+      "method": "POST",
+      "path": "/api/conversations",
+      "source": "server/server.go:1052"
+    },
+    {
+      "auth": "Authenticated",
+      "handler": "s.pgDeleteConversationsBatch",
+      "method": "POST",
+      "path": "/api/conversations/delete/batch",
+      "source": "server/server.go:1053"
+    },
+    {
+      "auth": "Authenticated",
+      "handler": "s.pgDeleteConversation",
+      "method": "DELETE",
+      "path": "/api/conversations/{id}",
+      "source": "server/server.go:1056"
+    },
+    {
+      "auth": "Authenticated",
+      "handler": "s.pgRenameConversation",
+      "method": "PATCH",
+      "path": "/api/conversations/{id}",
+      "source": "server/server.go:1054"
+    },
+    {
+      "auth": "Authenticated",
+      "handler": "s.pgConversationMessages",
+      "method": "GET",
+      "path": "/api/conversations/{id}/messages",
+      "source": "server/server.go:1057"
+    },
+    {
+      "auth": "Authenticated",
+      "handler": "s.pgSendConversationMessage",
+      "method": "POST",
+      "path": "/api/conversations/{id}/messages",
+      "source": "server/server.go:1058"
+    },
+    {
+      "auth": "Authenticated",
+      "handler": "s.pgConversationMsgDetail",
+      "method": "GET",
+      "path": "/api/conversations/{id}/messages/{seq}",
+      "source": "server/server.go:1060"
+    },
+    {
+      "auth": "Authenticated",
+      "handler": "s.pgUpdateConversation",
+      "method": "PATCH",
+      "path": "/api/conversations/{id}/profile",
+      "source": "server/server.go:1055"
+    },
+    {
+      "auth": "Authenticated",
+      "dynamic": true,
+      "handler": "s.sideParent+s.handleSideQuestions",
+      "method": "DELETE",
+      "path": "/api/conversations/{id}/side-questions",
+      "source": "server/side_questions.go:277 (loop conversation)"
+    },
+    {
+      "auth": "Authenticated",
+      "dynamic": true,
+      "handler": "s.sideParent+s.handleSideQuestions",
+      "method": "GET",
+      "path": "/api/conversations/{id}/side-questions",
+      "source": "server/side_questions.go:277 (loop conversation)"
+    },
+    {
+      "auth": "Authenticated",
+      "dynamic": true,
+      "handler": "s.sideParent+s.handleSideQuestions",
+      "method": "POST",
+      "path": "/api/conversations/{id}/side-questions",
+      "source": "server/side_questions.go:277 (loop conversation)"
+    },
+    {
+      "auth": "Authenticated",
+      "handler": "s.pgStopConversation",
+      "method": "POST",
+      "path": "/api/conversations/{id}/stop",
+      "source": "server/server.go:1059"
+    },
+    {
+      "auth": "Authenticated",
+      "handler": "s.convListTargetPins",
+      "method": "GET",
+      "path": "/api/conversations/{id}/target-pins",
+      "source": "server/server.go:1061"
+    },
+    {
+      "auth": "Authenticated",
+      "handler": "s.convRevokeTargetPin",
+      "method": "POST",
+      "path": "/api/conversations/{id}/target-pins/{pid}/revoke",
+      "source": "server/server.go:1062"
+    },
+    {
+      "auth": "Authenticated",
+      "handler": "s.activity",
+      "method": "GET",
+      "path": "/api/exploration/activity",
+      "source": "server/server.go:982"
+    },
+    {
+      "auth": "Authenticated",
+      "handler": "s.activityHistory",
+      "method": "GET",
+      "path": "/api/exploration/activity/history",
+      "source": "server/server.go:983"
+    },
+    {
+      "auth": "Authenticated",
+      "handler": "s.streamActivity",
+      "method": "GET",
+      "path": "/api/exploration/activity/stream",
+      "source": "server/server.go:986"
+    },
+    {
+      "auth": "Authenticated",
+      "handler": "s.activityDetail",
+      "method": "GET",
+      "path": "/api/exploration/activity/{seq}",
+      "source": "server/server.go:987"
+    },
+    {
+      "auth": "Authenticated",
+      "handler": "s.findings",
+      "method": "GET",
+      "path": "/api/exploration/findings",
+      "source": "server/server.go:963"
+    },
+    {
+      "auth": "Authenticated",
+      "handler": "s.findingAssetTree",
+      "method": "GET",
+      "path": "/api/exploration/findings/asset-tree",
+      "source": "server/server.go:965"
+    },
+    {
+      "auth": "Authenticated",
+      "handler": "s.bulkPatchFindingReportState",
+      "method": "POST",
+      "path": "/api/exploration/findings/bulk-report-state",
+      "source": "server/server.go:977"
+    },
+    {
+      "auth": "Authenticated",
+      "handler": "s.bulkPatchFindingStatus",
+      "method": "POST",
+      "path": "/api/exploration/findings/bulk-status",
+      "source": "server/server.go:976"
+    },
+    {
+      "auth": "Authenticated",
+      "handler": "s.findingsExport",
+      "method": "GET",
+      "path": "/api/exploration/findings/export",
+      "source": "server/server.go:967"
+    },
+    {
+      "auth": "Authenticated",
+      "handler": "s.findingGroups",
+      "method": "GET",
+      "path": "/api/exploration/findings/groups",
+      "source": "server/server.go:964"
+    },
+    {
+      "auth": "Authenticated",
+      "handler": "s.listActiveFindingRetests",
+      "method": "GET",
+      "path": "/api/exploration/findings/retests/active",
+      "source": "server/server.go:973"
+    },
+    {
+      "auth": "Authenticated",
+      "handler": "s.findingStats",
+      "method": "GET",
+      "path": "/api/exploration/findings/stats",
+      "source": "server/server.go:966"
+    },
+    {
+      "auth": "Authenticated",
+      "handler": "s.deleteFinding",
+      "method": "DELETE",
+      "path": "/api/exploration/findings/{id}",
+      "source": "server/server.go:978"
+    },
+    {
+      "auth": "Authenticated",
+      "handler": "s.getFinding",
+      "method": "GET",
+      "path": "/api/exploration/findings/{id}",
+      "source": "server/server.go:969"
+    },
+    {
+      "auth": "Authenticated",
+      "handler": "s.patchFinding",
+      "method": "PATCH",
+      "path": "/api/exploration/findings/{id}",
+      "source": "server/server.go:975"
+    },
+    {
+      "auth": "Authenticated",
+      "handler": "s.deepenFinding",
+      "method": "POST",
+      "path": "/api/exploration/findings/{id}/deepen",
+      "source": "server/server.go:971"
+    },
+    {
+      "auth": "Authenticated",
+      "handler": "s.findingLineage",
+      "method": "GET",
+      "path": "/api/exploration/findings/{id}/lineage",
+      "source": "server/server.go:970"
+    },
+    {
+      "auth": "Authenticated",
+      "handler": "s.listFindingRetests",
+      "method": "GET",
+      "path": "/api/exploration/findings/{id}/retests",
+      "source": "server/server.go:972"
+    },
+    {
+      "auth": "Authenticated",
+      "handler": "s.startFindingRetest",
+      "method": "POST",
+      "path": "/api/exploration/findings/{id}/retests",
+      "source": "server/server.go:974"
+    },
+    {
+      "auth": "Authenticated",
+      "dynamic": true,
+      "handler": "s.getFindingTraffic",
+      "method": "GET",
+      "path": "/api/exploration/findings/{id}/traffic",
+      "source": "server/finding_traffic.go:84 (base var)"
+    },
+    {
+      "auth": "Authenticated",
+      "dynamic": true,
+      "handler": "s.bindFindingTraffic",
+      "method": "POST",
+      "path": "/api/exploration/findings/{id}/traffic",
+      "source": "server/finding_traffic.go:84 (base var)"
+    },
+    {
+      "auth": "Authenticated",
+      "dynamic": true,
+      "handler": "s.editFindingTraffic",
+      "method": "PUT",
+      "path": "/api/exploration/findings/{id}/traffic/order",
+      "source": "server/finding_traffic.go:86 (base var)"
+    },
+    {
+      "auth": "Authenticated",
+      "dynamic": true,
+      "handler": "s.editFindingTraffic",
+      "method": "DELETE",
+      "path": "/api/exploration/findings/{id}/traffic/{binding_id}",
+      "source": "server/finding_traffic.go:86 (base var)"
+    },
+    {
+      "auth": "Authenticated",
+      "dynamic": true,
+      "handler": "s.getFindingTrafficDetail",
+      "method": "GET",
+      "path": "/api/exploration/findings/{id}/traffic/{binding_id}",
+      "source": "server/finding_traffic.go:86 (base var)"
+    },
+    {
+      "auth": "Authenticated",
+      "dynamic": true,
+      "handler": "s.editFindingTraffic",
+      "method": "PATCH",
+      "path": "/api/exploration/findings/{id}/traffic/{binding_id}",
+      "source": "server/finding_traffic.go:86 (base var)"
+    },
+    {
+      "auth": "Authenticated",
+      "dynamic": true,
+      "handler": "s.getFindingTrafficBody",
+      "method": "GET",
+      "path": "/api/exploration/findings/{id}/traffic/{binding_id}/body",
+      "source": "server/finding_traffic.go:86 (base var)"
+    },
+    {
+      "auth": "Authenticated",
+      "handler": "s.frontier",
+      "method": "GET",
+      "path": "/api/exploration/frontier",
+      "source": "server/server.go:962"
+    },
+    {
+      "auth": "Authenticated",
+      "handler": "s.explorationGraph",
+      "method": "GET",
+      "path": "/api/exploration/graph",
+      "source": "server/server.go:980"
+    },
+    {
+      "auth": "Authenticated",
+      "handler": "s.intents",
+      "method": "GET",
+      "path": "/api/exploration/intents",
+      "source": "server/server.go:979"
+    },
+    {
+      "auth": "Authenticated",
+      "handler": "s.newMainSession",
+      "method": "POST",
+      "path": "/api/exploration/main-session/new",
+      "source": "server/server.go:985"
+    },
+    {
+      "auth": "Authenticated",
+      "handler": "s.mainSessions",
+      "method": "GET",
+      "path": "/api/exploration/main-sessions",
+      "source": "server/server.go:984"
+    },
+    {
+      "auth": "Authenticated",
+      "handler": "s.explorationNodes",
+      "method": "GET",
+      "path": "/api/exploration/nodes",
+      "source": "server/server.go:981"
+    },
+    {
+      "auth": "Authenticated",
+      "handler": "s.tokenStats",
+      "method": "GET",
+      "path": "/api/exploration/tokens",
+      "source": "server/server.go:988"
+    },
+    {
+      "auth": "Authenticated",
+      "handler": "s.gc",
+      "method": "POST",
+      "path": "/api/gc",
+      "source": "server/server.go:994"
+    },
+    {
+      "auth": "Public",
+      "handler": "s.health",
+      "method": "GET",
+      "path": "/api/health",
+      "source": "server/server.go:855"
+    },
+    {
+      "auth": "Authenticated",
+      "handler": "s.interceptHistory",
+      "method": "GET",
+      "path": "/api/intercept/history",
+      "source": "server/server.go:1181"
+    },
+    {
+      "auth": "Authenticated",
+      "handler": "s.interceptDetail",
+      "method": "GET",
+      "path": "/api/intercept/history/{id}",
+      "source": "server/server.go:1182"
+    },
+    {
+      "auth": "Authenticated",
+      "handler": "s.interceptExecution",
+      "method": "GET",
+      "path": "/api/intercept/history/{id}/execution",
+      "source": "server/server.go:1183"
+    },
+    {
+      "auth": "Authenticated",
+      "handler": "s.interceptGetJudgeConfig",
+      "method": "GET",
+      "path": "/api/intercept/judge",
+      "source": "server/server.go:1192"
+    },
+    {
+      "auth": "Authenticated",
+      "handler": "s.interceptSetJudgeConfig",
+      "method": "PUT",
+      "path": "/api/intercept/judge",
+      "source": "server/server.go:1193"
+    },
+    {
+      "auth": "Authenticated",
+      "handler": "s.interceptJudgeUsage",
+      "method": "GET",
+      "path": "/api/intercept/judge/usage",
+      "source": "server/server.go:1194"
+    },
+    {
+      "auth": "Authenticated",
+      "handler": "s.interceptListPending",
+      "method": "GET",
+      "path": "/api/intercept/pending",
+      "source": "server/server.go:1176"
+    },
+    {
+      "auth": "Authenticated",
+      "handler": "s.interceptBatchDecide",
+      "method": "POST",
+      "path": "/api/intercept/pending/batch-decide",
+      "source": "server/server.go:1179"
+    },
+    {
+      "auth": "Authenticated",
+      "handler": "s.interceptGetOne",
+      "method": "GET",
+      "path": "/api/intercept/pending/{id}",
+      "source": "server/server.go:1177"
+    },
+    {
+      "auth": "Authenticated",
+      "handler": "s.interceptAlwaysAllow",
+      "method": "POST",
+      "path": "/api/intercept/pending/{id}/always-allow",
+      "source": "server/server.go:1180"
+    },
+    {
+      "auth": "Authenticated",
+      "handler": "s.interceptDecide",
+      "method": "POST",
+      "path": "/api/intercept/pending/{id}/decide",
+      "source": "server/server.go:1178"
+    },
+    {
+      "auth": "Authenticated",
+      "handler": "s.interceptListRules",
+      "method": "GET",
+      "path": "/api/intercept/rules",
+      "source": "server/server.go:1138"
+    },
+    {
+      "auth": "Authenticated",
+      "handler": "s.interceptCreateRule",
+      "method": "POST",
+      "path": "/api/intercept/rules",
+      "source": "server/server.go:1139"
+    },
+    {
+      "auth": "Authenticated",
+      "handler": "s.interceptDeleteRule",
+      "method": "DELETE",
+      "path": "/api/intercept/rules/{id}",
+      "source": "server/server.go:1141"
+    },
+    {
+      "auth": "Authenticated",
+      "handler": "s.interceptUpdateRule",
+      "method": "PUT",
+      "path": "/api/intercept/rules/{id}",
+      "source": "server/server.go:1140"
+    },
+    {
+      "auth": "Authenticated",
+      "handler": "s.interceptToggleRule",
+      "method": "POST",
+      "path": "/api/intercept/rules/{id}/toggle",
+      "source": "server/server.go:1142"
+    },
+    {
+      "auth": "Authenticated",
+      "handler": "s.interceptListTaskItems",
+      "method": "GET",
+      "path": "/api/intercept/task/{taskID}",
+      "source": "server/server.go:1184"
+    },
+    {
+      "auth": "Authenticated",
+      "handler": "s.interceptTaskPendingSummary",
+      "method": "GET",
+      "path": "/api/intercept/task/{taskID}/pending-summary",
+      "source": "server/server.go:1185"
+    },
+    {
+      "auth": "Authenticated",
+      "handler": "s.interceptGetToolConfig",
+      "method": "GET",
+      "path": "/api/intercept/tool-config",
+      "source": "server/server.go:1186"
+    },
+    {
+      "auth": "Authenticated",
+      "handler": "s.interceptSetToolConfig",
+      "method": "PUT",
+      "path": "/api/intercept/tool-config",
+      "source": "server/server.go:1187"
+    },
+    {
+      "auth": "Authenticated",
+      "handler": "s.getLLM",
+      "method": "GET",
+      "path": "/api/llm",
+      "source": "server/server.go:943"
+    },
+    {
+      "auth": "Authenticated",
+      "handler": "s.setLLM",
+      "method": "POST",
+      "path": "/api/llm",
+      "source": "server/server.go:944"
+    },
+    {
+      "auth": "Authenticated",
+      "handler": "s.pgLLMContextSummary",
+      "method": "GET",
+      "path": "/api/llm/context/summary",
+      "source": "server/server.go:1011"
+    },
+    {
+      "auth": "Authenticated",
+      "handler": "s.pgListModels",
+      "method": "POST",
+      "path": "/api/llm/models",
+      "source": "server/server.go:1135"
+    },
+    {
+      "auth": "Authenticated",
+      "handler": "s.previewLLMPolicy",
+      "method": "POST",
+      "path": "/api/llm/policy",
+      "source": "server/server.go:946"
+    },
+    {
+      "auth": "Authenticated",
+      "handler": "s.pgLLMPoolStatus",
+      "method": "GET",
+      "path": "/api/llm/pool",
+      "source": "server/server.go:1133"
+    },
+    {
+      "auth": "Authenticated",
+      "handler": "s.pgLLMPoolReset",
+      "method": "POST",
+      "path": "/api/llm/pool/reset",
+      "source": "server/server.go:1134"
+    },
+    {
+      "auth": "Authenticated",
+      "handler": "s.pgListProfiles",
+      "method": "GET",
+      "path": "/api/llm/profiles",
+      "source": "server/server.go:1127"
+    },
+    {
+      "auth": "Authenticated",
+      "handler": "s.pgSaveProfile",
+      "method": "POST",
+      "path": "/api/llm/profiles",
+      "source": "server/server.go:1128"
+    },
+    {
+      "auth": "Authenticated",
+      "handler": "s.pgActivateProfile",
+      "method": "POST",
+      "path": "/api/llm/profiles/active",
+      "source": "server/server.go:1130"
+    },
+    {
+      "auth": "Authenticated",
+      "handler": "s.pgDeleteProfile",
+      "method": "DELETE",
+      "path": "/api/llm/profiles/{id}",
+      "source": "server/server.go:1129"
+    },
+    {
+      "auth": "Authenticated",
+      "handler": "s.pgDeleteLLMRecords",
+      "method": "DELETE",
+      "path": "/api/llm/records",
+      "source": "server/server.go:1012"
+    },
+    {
+      "auth": "Authenticated",
+      "handler": "s.pgListLLMRecords",
+      "method": "GET",
+      "path": "/api/llm/records",
+      "source": "server/server.go:1010"
+    },
+    {
+      "auth": "Authenticated",
+      "handler": "s.pgTokenByModel",
+      "method": "GET",
+      "path": "/api/llm/records/by-model",
+      "source": "server/server.go:1014"
+    },
+    {
+      "auth": "Authenticated",
+      "handler": "s.pgLLMTasks",
+      "method": "GET",
+      "path": "/api/llm/records/tasks",
+      "source": "server/server.go:1013"
+    },
+    {
+      "auth": "Authenticated",
+      "handler": "s.pgGetLLMRecord",
+      "method": "GET",
+      "path": "/api/llm/records/{id}",
+      "source": "server/server.go:1015"
+    },
+    {
+      "auth": "Authenticated",
+      "handler": "s.pgGetLLMRetryPolicy",
+      "method": "GET",
+      "path": "/api/llm/retry-policy",
+      "source": "server/server.go:1131"
+    },
+    {
+      "auth": "Authenticated",
+      "handler": "s.pgSaveLLMRetryPolicy",
+      "method": "POST",
+      "path": "/api/llm/retry-policy",
+      "source": "server/server.go:1132"
+    },
+    {
+      "auth": "Authenticated",
+      "handler": "s.testLLM",
+      "method": "POST",
+      "path": "/api/llm/test",
+      "source": "server/server.go:945"
+    },
+    {
+      "auth": "Authenticated",
+      "handler": "s.getLogs",
+      "method": "GET",
+      "path": "/api/logs",
+      "source": "server/server.go:858"
+    },
+    {
+      "auth": "Authenticated",
+      "handler": "s.getLogsHistory",
+      "method": "GET",
+      "path": "/api/logs/history",
+      "source": "server/server.go:859"
+    },
+    {
+      "auth": "Authenticated",
+      "handler": "s.streamLogs",
+      "method": "GET",
+      "path": "/api/logs/stream",
+      "source": "server/server.go:860"
+    },
+    {
+      "auth": "Authenticated",
+      "handler": "s.pgListMCP",
+      "method": "GET",
+      "path": "/api/mcp",
+      "source": "server/server.go:1095"
+    },
+    {
+      "auth": "Authenticated",
+      "handler": "s.pgSaveMCP",
+      "method": "POST",
+      "path": "/api/mcp",
+      "source": "server/server.go:1096"
+    },
+    {
+      "auth": "Authenticated",
+      "handler": "s.pgDeleteMCP",
+      "method": "DELETE",
+      "path": "/api/mcp/{id}",
+      "source": "server/server.go:1097"
+    },
+    {
+      "auth": "Authenticated",
+      "handler": "s.pgRefreshMCP",
+      "method": "POST",
+      "path": "/api/mcp/{id}/refresh",
+      "source": "server/server.go:1099"
+    },
+    {
+      "auth": "Authenticated",
+      "handler": "s.pgMCPTools",
+      "method": "GET",
+      "path": "/api/mcp/{id}/tools",
+      "source": "server/server.go:1098"
+    },
+    {
+      "auth": "Authenticated",
+      "handler": "s.me",
+      "method": "GET",
+      "path": "/api/me",
+      "source": "server/server.go:853"
+    },
+    {
+      "auth": "Authenticated",
+      "handler": "s.notifyListChannels",
+      "method": "GET",
+      "path": "/api/notify/channels",
+      "source": "server/server.go:1027"
+    },
+    {
+      "auth": "Authenticated",
+      "handler": "s.notifyCreateChannel",
+      "method": "POST",
+      "path": "/api/notify/channels",
+      "source": "server/server.go:1028"
+    },
+    {
+      "auth": "Authenticated",
+      "handler": "s.notifyDeleteChannel",
+      "method": "DELETE",
+      "path": "/api/notify/channels/{id}",
+      "source": "server/server.go:1030"
+    },
+    {
+      "auth": "Authenticated",
+      "handler": "s.notifyUpdateChannel",
+      "method": "PATCH",
+      "path": "/api/notify/channels/{id}",
+      "source": "server/server.go:1029"
+    },
+    {
+      "auth": "Authenticated",
+      "handler": "s.notifyTestChannel",
+      "method": "POST",
+      "path": "/api/notify/channels/{id}/test",
+      "source": "server/server.go:1031"
+    },
+    {
+      "auth": "Authenticated",
+      "handler": "s.notifyListDeliveries",
+      "method": "GET",
+      "path": "/api/notify/deliveries",
+      "source": "server/server.go:1032"
+    },
+    {
+      "auth": "Authenticated",
+      "handler": "s.notifyRetryDelivery",
+      "method": "POST",
+      "path": "/api/notify/deliveries/{id}/retry",
+      "source": "server/server.go:1033"
+    },
+    {
+      "auth": "Authenticated",
+      "handler": "s.notifyMeta",
+      "method": "GET",
+      "path": "/api/notify/meta",
+      "source": "server/server.go:1026"
+    },
+    {
+      "auth": "Authenticated",
+      "handler": "s.proxyPoolList",
+      "method": "GET",
+      "path": "/api/proxy-pool",
+      "source": "server/server.go:1152"
+    },
+    {
+      "auth": "Authenticated",
+      "handler": "s.proxyPoolCreate",
+      "method": "POST",
+      "path": "/api/proxy-pool",
+      "source": "server/server.go:1153"
+    },
+    {
+      "auth": "Authenticated",
+      "handler": "s.proxyPoolDelete",
+      "method": "DELETE",
+      "path": "/api/proxy-pool/{id}",
+      "source": "server/server.go:1155"
+    },
+    {
+      "auth": "Authenticated",
+      "handler": "s.proxyPoolUpdate",
+      "method": "PATCH",
+      "path": "/api/proxy-pool/{id}",
+      "source": "server/server.go:1154"
+    },
+    {
+      "auth": "Authenticated",
+      "handler": "s.proxyPoolActivate",
+      "method": "POST",
+      "path": "/api/proxy-pool/{id}/activate",
+      "source": "server/server.go:1156"
+    },
+    {
+      "auth": "Authenticated",
+      "handler": "s.proxyPoolCheck",
+      "method": "POST",
+      "path": "/api/proxy-pool/{id}/check",
+      "source": "server/server.go:1157"
+    },
+    {
+      "auth": "Public",
+      "handler": "s.ready",
+      "method": "GET",
+      "path": "/api/ready",
+      "source": "server/server.go:856"
+    },
+    {
+      "auth": "Authenticated",
+      "handler": "s.getReport",
+      "method": "GET",
+      "path": "/api/report",
+      "source": "server/server.go:1040"
+    },
+    {
+      "auth": "Authenticated",
+      "handler": "s.getSettings",
+      "method": "GET",
+      "path": "/api/settings",
+      "source": "server/server.go:1021"
+    },
+    {
+      "auth": "Authenticated",
+      "handler": "s.putSettings",
+      "method": "PUT",
+      "path": "/api/settings",
+      "source": "server/server.go:1022"
+    },
+    {
+      "auth": "Authenticated",
+      "handler": "s.getDNSLog",
+      "method": "GET",
+      "path": "/api/settings/dnslog",
+      "source": "server/server.go:1016"
+    },
+    {
+      "auth": "Authenticated",
+      "handler": "s.putDNSLog",
+      "method": "PUT",
+      "path": "/api/settings/dnslog",
+      "source": "server/server.go:1017"
+    },
+    {
+      "auth": "Authenticated",
+      "handler": "s.testDNSLog",
+      "method": "POST",
+      "path": "/api/settings/dnslog/test",
+      "source": "server/server.go:1018"
+    },
+    {
+      "auth": "Authenticated",
+      "handler": "s.testGlobalProxy",
+      "method": "POST",
+      "path": "/api/settings/global-proxy/test",
+      "source": "server/server.go:1039"
+    },
+    {
+      "auth": "Authenticated",
+      "handler": "s.noiseStatus",
+      "method": "GET",
+      "path": "/api/settings/noise",
+      "source": "server/server.go:1023"
+    },
+    {
+      "auth": "Authenticated",
+      "handler": "s.pgDetectPython",
+      "method": "POST",
+      "path": "/api/settings/python/detect",
+      "source": "server/server.go:1092"
+    },
+    {
+      "auth": "Authenticated",
+      "handler": "s.getSSRFVerification",
+      "method": "GET",
+      "path": "/api/settings/ssrf-verification",
+      "source": "server/server.go:1019"
+    },
+    {
+      "auth": "Authenticated",
+      "handler": "s.putSSRFVerification",
+      "method": "PUT",
+      "path": "/api/settings/ssrf-verification",
+      "source": "server/server.go:1020"
+    },
+    {
+      "auth": "Authenticated",
+      "handler": "s.testWebSearch",
+      "method": "POST",
+      "path": "/api/settings/web-search/test",
+      "source": "server/server.go:1038"
+    },
+    {
+      "auth": "Authenticated",
+      "handler": "s.cancelSideRequest",
+      "method": "POST",
+      "path": "/api/side-questions/{requestID}/cancel",
+      "source": "server/side_questions.go:286"
+    },
+    {
+      "auth": "Authenticated",
+      "handler": "s.sideEvents",
+      "method": "GET",
+      "path": "/api/side-questions/{requestID}/events",
+      "source": "server/side_questions.go:285"
+    },
+    {
+      "auth": "Authenticated",
+      "handler": "s.skillGaps",
+      "method": "GET",
+      "path": "/api/skill-gaps",
+      "source": "server/server.go:864"
+    },
+    {
+      "auth": "Authenticated",
+      "handler": "s.fsListSkills",
+      "method": "GET",
+      "path": "/api/skills",
+      "source": "server/server.go:1107"
+    },
+    {
+      "auth": "Authenticated",
+      "handler": "s.fsCreateSkill",
+      "method": "POST",
+      "path": "/api/skills",
+      "source": "server/server.go:1108"
+    },
+    {
+      "auth": "Authenticated",
+      "handler": "s.fsMissingSkills",
+      "method": "GET",
+      "path": "/api/skills/missing",
+      "source": "server/server.go:1111"
+    },
+    {
+      "auth": "Authenticated",
+      "handler": "s.fsUploadSkill",
+      "method": "POST",
+      "path": "/api/skills/upload",
+      "source": "server/server.go:1109"
+    },
+    {
+      "auth": "Authenticated",
+      "handler": "s.fsDeleteSkill",
+      "method": "DELETE",
+      "path": "/api/skills/{name}",
+      "source": "server/server.go:1110"
+    },
+    {
+      "auth": "Authenticated",
+      "handler": "s.fsCreateDir",
+      "method": "POST",
+      "path": "/api/skills/{name}/dirs",
+      "source": "server/server.go:1114"
+    },
+    {
+      "auth": "Authenticated",
+      "handler": "s.fsListFiles",
+      "method": "GET",
+      "path": "/api/skills/{name}/files",
+      "source": "server/server.go:1115"
+    },
+    {
+      "auth": "Authenticated",
+      "handler": "s.fsDeletePath",
+      "method": "DELETE",
+      "path": "/api/skills/{name}/files/{file...}",
+      "source": "server/server.go:1119"
+    },
+    {
+      "auth": "Authenticated",
+      "handler": "s.fsReadFile",
+      "method": "GET",
+      "path": "/api/skills/{name}/files/{file...}",
+      "source": "server/server.go:1117"
+    },
+    {
+      "auth": "Authenticated",
+      "handler": "s.fsWriteFile",
+      "method": "PUT",
+      "path": "/api/skills/{name}/files/{file...}",
+      "source": "server/server.go:1118"
+    },
+    {
+      "auth": "Authenticated",
+      "handler": "s.fsUpdateSkillMeta",
+      "method": "PUT",
+      "path": "/api/skills/{name}/meta",
+      "source": "server/server.go:1113"
+    },
+    {
+      "auth": "Authenticated",
+      "handler": "s.fsSkillUsage",
+      "method": "GET",
+      "path": "/api/skills/{name}/usage",
+      "source": "server/server.go:1112"
+    },
+    {
+      "auth": "Authenticated",
+      "handler": "s.stats",
+      "method": "GET",
+      "path": "/api/stats",
+      "source": "server/server.go:857"
+    },
+    {
+      "auth": "Authenticated",
+      "handler": "s.syncSSDatasource",
+      "method": "POST",
+      "path": "/api/sync/scopesentry/datasource",
+      "source": "server/server.go:1102"
+    },
+    {
+      "auth": "Authenticated",
+      "handler": "s.syncSSProjects",
+      "method": "GET",
+      "path": "/api/sync/scopesentry/projects",
+      "source": "server/server.go:1103"
+    },
+    {
+      "auth": "Authenticated",
+      "handler": "s.syncSSStatus",
+      "method": "GET",
+      "path": "/api/sync/scopesentry/status",
+      "source": "server/server.go:1101"
+    },
+    {
+      "auth": "Authenticated",
+      "handler": "s.syncSSRun",
+      "method": "POST",
+      "path": "/api/sync/scopesentry/sync",
+      "source": "server/server.go:1105"
+    },
+    {
+      "auth": "Authenticated",
+      "handler": "s.syncSSTasks",
+      "method": "GET",
+      "path": "/api/sync/scopesentry/tasks",
+      "source": "server/server.go:1104"
+    },
+    {
+      "auth": "Authenticated",
+      "handler": "s.targetGateGetExemptions",
+      "method": "GET",
+      "path": "/api/target-gate/exemptions",
+      "source": "server/server.go:1188"
+    },
+    {
+      "auth": "Authenticated",
+      "handler": "s.targetGateSetExemptions",
+      "method": "PUT",
+      "path": "/api/target-gate/exemptions",
+      "source": "server/server.go:1189"
+    },
+    {
+      "auth": "Authenticated",
+      "handler": "s.targetGateExemptionHistory",
+      "method": "GET",
+      "path": "/api/target-gate/exemptions/history",
+      "source": "server/server.go:1190"
+    },
+    {
+      "auth": "Authenticated",
+      "handler": "s.targetGatePosture",
+      "method": "GET",
+      "path": "/api/target-gate/posture",
+      "source": "server/server.go:1191"
+    },
+    {
+      "auth": "Authenticated",
+      "handler": "s.listTaskArchives",
+      "method": "GET",
+      "path": "/api/task-archives",
+      "source": "server/server.go:893"
+    },
+    {
+      "auth": "Authenticated",
+      "handler": "s.deleteTaskArchivesBatch",
+      "method": "POST",
+      "path": "/api/task-archives/delete/batch",
+      "source": "server/server.go:903"
+    },
+    {
+      "auth": "Authenticated",
+      "handler": "s.restoreTaskArchivesBatch",
+      "method": "POST",
+      "path": "/api/task-archives/restore/batch",
+      "source": "server/server.go:901"
+    },
+    {
+      "auth": "Authenticated",
+      "handler": "s.queueTaskArchiveDelete",
+      "method": "DELETE",
+      "path": "/api/task-archives/{id}",
+      "source": "server/server.go:902"
+    },
+    {
+      "auth": "Authenticated",
+      "handler": "s.getTaskArchive",
+      "method": "GET",
+      "path": "/api/task-archives/{id}",
+      "source": "server/server.go:894"
+    },
+    {
+      "auth": "Authenticated",
+      "handler": "s.queueTaskArchiveRestore",
+      "method": "POST",
+      "path": "/api/task-archives/{id}/restore",
+      "source": "server/server.go:900"
+    },
+    {
+      "auth": "Authenticated",
+      "handler": "s.pgListTaskCategories",
+      "method": "GET",
+      "path": "/api/task-categories",
+      "source": "server/server.go:865"
+    },
+    {
+      "auth": "Authenticated",
+      "handler": "s.pgCreateTaskCategory",
+      "method": "POST",
+      "path": "/api/task-categories",
+      "source": "server/server.go:866"
+    },
+    {
+      "auth": "Authenticated",
+      "handler": "s.pgDeleteTaskCategory",
+      "method": "DELETE",
+      "path": "/api/task-categories/{id}",
+      "source": "server/server.go:868"
+    },
+    {
+      "auth": "Authenticated",
+      "handler": "s.pgRenameTaskCategory",
+      "method": "PATCH",
+      "path": "/api/task-categories/{id}",
+      "source": "server/server.go:867"
+    },
+    {
+      "auth": "Authenticated",
+      "handler": "s.pgListTaskTemplates",
+      "method": "GET",
+      "path": "/api/task-templates",
+      "source": "server/server.go:870"
+    },
+    {
+      "auth": "Authenticated",
+      "handler": "s.pgCreateTaskTemplate",
+      "method": "POST",
+      "path": "/api/task-templates",
+      "source": "server/server.go:871"
+    },
+    {
+      "auth": "Authenticated",
+      "handler": "s.pgDeleteTaskTemplate",
+      "method": "DELETE",
+      "path": "/api/task-templates/{id}",
+      "source": "server/server.go:873"
+    },
+    {
+      "auth": "Authenticated",
+      "handler": "s.pgUpdateTaskTemplate",
+      "method": "PATCH",
+      "path": "/api/task-templates/{id}",
+      "source": "server/server.go:872"
+    },
+    {
+      "auth": "Authenticated",
+      "handler": "s.listTasks",
+      "method": "GET",
+      "path": "/api/tasks",
+      "source": "server/server.go:862"
+    },
+    {
+      "auth": "Authenticated",
+      "handler": "s.createTask",
+      "method": "POST",
+      "path": "/api/tasks",
+      "source": "server/server.go:863"
+    },
+    {
+      "auth": "Authenticated",
+      "handler": "s.queueTaskArchivesBatch",
+      "method": "POST",
+      "path": "/api/tasks/archive/batch",
+      "source": "server/server.go:899"
+    },
+    {
+      "auth": "Authenticated",
+      "handler": "s.updateTasksCategoryBatch",
+      "method": "POST",
+      "path": "/api/tasks/category/batch",
+      "source": "server/server.go:869"
+    },
+    {
+      "auth": "Authenticated",
+      "handler": "s.controlTasksBatch",
+      "method": "POST",
+      "path": "/api/tasks/control/batch",
+      "source": "server/server.go:892"
+    },
+    {
+      "auth": "Authenticated",
+      "handler": "s.pgDeleteTask",
+      "method": "DELETE",
+      "path": "/api/tasks/{id}",
+      "source": "server/server.go:1048"
+    },
+    {
+      "auth": "Authenticated",
+      "handler": "s.getTask",
+      "method": "GET",
+      "path": "/api/tasks/{id}",
+      "source": "server/server.go:874"
+    },
+    {
+      "auth": "Authenticated",
+      "handler": "s.updateTaskMetadata",
+      "method": "PATCH",
+      "path": "/api/tasks/{id}",
+      "source": "server/server.go:882"
+    },
+    {
+      "auth": "Authenticated",
+      "handler": "s.queueTaskArchive",
+      "method": "POST",
+      "path": "/api/tasks/{id}/archive",
+      "source": "server/server.go:898"
+    },
+    {
+      "auth": "Authenticated",
+      "handler": "s.taskAssetRefs",
+      "method": "GET",
+      "path": "/api/tasks/{id}/asset-refs",
+      "source": "server/server.go:908"
+    },
+    {
+      "auth": "Authenticated",
+      "handler": "s.attachTaskAssets",
+      "method": "POST",
+      "path": "/api/tasks/{id}/assets",
+      "source": "server/server.go:909"
+    },
+    {
+      "auth": "Authenticated",
+      "handler": "s.detachTaskAsset",
+      "method": "DELETE",
+      "path": "/api/tasks/{id}/assets/{assetID}",
+      "source": "server/server.go:910"
+    },
+    {
+      "auth": "Authenticated",
+      "handler": "s.updateTaskCategory",
+      "method": "PATCH",
+      "path": "/api/tasks/{id}/category",
+      "source": "server/server.go:883"
+    },
+    {
+      "auth": "Authenticated",
+      "dynamic": true,
+      "handler": "s.sideParent+s.handleSideQuestions",
+      "method": "DELETE",
+      "path": "/api/tasks/{id}/chat/side-questions",
+      "source": "server/side_questions.go:277 (loop main)"
+    },
+    {
+      "auth": "Authenticated",
+      "dynamic": true,
+      "handler": "s.sideParent+s.handleSideQuestions",
+      "method": "GET",
+      "path": "/api/tasks/{id}/chat/side-questions",
+      "source": "server/side_questions.go:277 (loop main)"
+    },
+    {
+      "auth": "Authenticated",
+      "dynamic": true,
+      "handler": "s.sideParent+s.handleSideQuestions",
+      "method": "POST",
+      "path": "/api/tasks/{id}/chat/side-questions",
+      "source": "server/side_questions.go:277 (loop main)"
+    },
+    {
+      "auth": "Authenticated",
+      "handler": "s.taskChatStatus",
+      "method": "GET",
+      "path": "/api/tasks/{id}/chat/status",
+      "source": "server/server.go:1044"
+    },
+    {
+      "auth": "Authenticated",
+      "handler": "s.stopChat",
+      "method": "POST",
+      "path": "/api/tasks/{id}/chat/stop",
+      "source": "server/server.go:1045"
+    },
+    {
+      "auth": "Authenticated",
+      "handler": "s.listConstraints",
+      "method": "GET",
+      "path": "/api/tasks/{id}/constraints",
+      "source": "server/server.go:928"
+    },
+    {
+      "auth": "Authenticated",
+      "handler": "s.addConstraint",
+      "method": "POST",
+      "path": "/api/tasks/{id}/constraints",
+      "source": "server/server.go:929"
+    },
+    {
+      "auth": "Authenticated",
+      "handler": "s.deleteConstraint",
+      "method": "DELETE",
+      "path": "/api/tasks/{id}/constraints/{cid}",
+      "source": "server/server.go:931"
+    },
+    {
+      "auth": "Authenticated",
+      "handler": "s.editConstraint",
+      "method": "PATCH",
+      "path": "/api/tasks/{id}/constraints/{cid}",
+      "source": "server/server.go:930"
+    },
+    {
+      "auth": "Authenticated",
+      "handler": "s.control",
+      "method": "POST",
+      "path": "/api/tasks/{id}/control",
+      "source": "server/server.go:932"
+    },
+    {
+      "auth": "Authenticated",
+      "handler": "s.taskCoverage",
+      "method": "GET",
+      "path": "/api/tasks/{id}/coverage",
+      "source": "server/server.go:904"
+    },
+    {
+      "auth": "Authenticated",
+      "handler": "s.taskCoverageGraph",
+      "method": "GET",
+      "path": "/api/tasks/{id}/coverage-graph",
+      "source": "server/server.go:907"
+    },
+    {
+      "auth": "Authenticated",
+      "handler": "s.taskCoverageFrontier",
+      "method": "GET",
+      "path": "/api/tasks/{id}/coverage/frontier",
+      "source": "server/server.go:905"
+    },
+    {
+      "auth": "Authenticated",
+      "handler": "s.waiveTaskCoverageFrontier",
+      "method": "POST",
+      "path": "/api/tasks/{id}/coverage/waive",
+      "source": "server/server.go:906"
+    },
+    {
+      "auth": "Authenticated",
+      "handler": "s.listTaskCredentials",
+      "method": "GET",
+      "path": "/api/tasks/{id}/credentials",
+      "source": "server/server.go:895"
+    },
+    {
+      "auth": "Authenticated",
+      "handler": "s.addTaskCredential",
+      "method": "POST",
+      "path": "/api/tasks/{id}/credentials",
+      "source": "server/server.go:896"
+    },
+    {
+      "auth": "Authenticated",
+      "handler": "s.deleteTaskCredential",
+      "method": "DELETE",
+      "path": "/api/tasks/{id}/credentials/{cid}",
+      "source": "server/server.go:897"
+    },
+    {
+      "auth": "Authenticated",
+      "handler": "s.taskDreamerCandidates",
+      "method": "GET",
+      "path": "/api/tasks/{id}/dreamer/candidates",
+      "source": "server/server.go:878"
+    },
+    {
+      "auth": "Authenticated",
+      "handler": "s.taskDreamerSettings",
+      "method": "GET",
+      "path": "/api/tasks/{id}/dreamer/settings",
+      "source": "server/server.go:879"
+    },
+    {
+      "auth": "Authenticated",
+      "handler": "s.taskDreamerSettings",
+      "method": "PUT",
+      "path": "/api/tasks/{id}/dreamer/settings",
+      "source": "server/server.go:880"
+    },
+    {
+      "auth": "Authenticated",
+      "handler": "s.taskEgress",
+      "method": "GET",
+      "path": "/api/tasks/{id}/egress",
+      "source": "server/server.go:876"
+    },
+    {
+      "auth": "Authenticated",
+      "handler": "s.extendTaskHandler",
+      "method": "POST",
+      "path": "/api/tasks/{id}/extend",
+      "source": "server/server.go:934"
+    },
+    {
+      "auth": "Authenticated",
+      "handler": "s.listGoals",
+      "method": "GET",
+      "path": "/api/tasks/{id}/goals",
+      "source": "server/server.go:924"
+    },
+    {
+      "auth": "Authenticated",
+      "handler": "s.addGoal",
+      "method": "POST",
+      "path": "/api/tasks/{id}/goals",
+      "source": "server/server.go:925"
+    },
+    {
+      "auth": "Authenticated",
+      "handler": "s.deleteGoal",
+      "method": "DELETE",
+      "path": "/api/tasks/{id}/goals/{gid}",
+      "source": "server/server.go:927"
+    },
+    {
+      "auth": "Authenticated",
+      "handler": "s.editGoal",
+      "method": "PATCH",
+      "path": "/api/tasks/{id}/goals/{gid}",
+      "source": "server/server.go:926"
+    },
+    {
+      "auth": "Authenticated",
+      "handler": "s.taskIntentAssets",
+      "method": "GET",
+      "path": "/api/tasks/{id}/intent-assets",
+      "source": "server/server.go:911"
+    },
+    {
+      "auth": "Authenticated",
+      "handler": "s.rerunBlocked",
+      "method": "POST",
+      "path": "/api/tasks/{id}/intents/rerun-blocked",
+      "source": "server/server.go:940"
+    },
+    {
+      "auth": "Authenticated",
+      "handler": "s.controlIntent",
+      "method": "POST",
+      "path": "/api/tasks/{id}/intents/{iid}/control",
+      "source": "server/server.go:937"
+    },
+    {
+      "auth": "Authenticated",
+      "handler": "s.sendWorkerMessage",
+      "method": "POST",
+      "path": "/api/tasks/{id}/intents/{iid}/messages",
+      "source": "server/server.go:938"
+    },
+    {
+      "auth": "Authenticated",
+      "handler": "s.rerunIntent",
+      "method": "POST",
+      "path": "/api/tasks/{id}/intents/{iid}/rerun",
+      "source": "server/server.go:939"
+    },
+    {
+      "auth": "Authenticated",
+      "dynamic": true,
+      "handler": "s.sideParent+s.handleSideQuestions",
+      "method": "DELETE",
+      "path": "/api/tasks/{id}/intents/{iid}/side-questions",
+      "source": "server/side_questions.go:277 (loop worker)"
+    },
+    {
+      "auth": "Authenticated",
+      "dynamic": true,
+      "handler": "s.sideParent+s.handleSideQuestions",
+      "method": "GET",
+      "path": "/api/tasks/{id}/intents/{iid}/side-questions",
+      "source": "server/side_questions.go:277 (loop worker)"
+    },
+    {
+      "auth": "Authenticated",
+      "dynamic": true,
+      "handler": "s.sideParent+s.handleSideQuestions",
+      "method": "POST",
+      "path": "/api/tasks/{id}/intents/{iid}/side-questions",
+      "source": "server/side_questions.go:277 (loop worker)"
+    },
+    {
+      "auth": "Authenticated",
+      "handler": "s.taskInterceptListRules",
+      "method": "GET",
+      "path": "/api/tasks/{id}/intercept-rules",
+      "source": "server/server.go:885"
+    },
+    {
+      "auth": "Authenticated",
+      "handler": "s.taskInterceptCreateRule",
+      "method": "POST",
+      "path": "/api/tasks/{id}/intercept-rules",
+      "source": "server/server.go:886"
+    },
+    {
+      "auth": "Authenticated",
+      "handler": "s.taskInterceptDeleteRule",
+      "method": "DELETE",
+      "path": "/api/tasks/{id}/intercept-rules/{rid}",
+      "source": "server/server.go:888"
+    },
+    {
+      "auth": "Authenticated",
+      "handler": "s.taskInterceptUpdateRule",
+      "method": "PUT",
+      "path": "/api/tasks/{id}/intercept-rules/{rid}",
+      "source": "server/server.go:887"
+    },
+    {
+      "auth": "Authenticated",
+      "handler": "s.taskInterceptToggleRule",
+      "method": "POST",
+      "path": "/api/tasks/{id}/intercept-rules/{rid}/toggle",
+      "source": "server/server.go:889"
+    },
+    {
+      "auth": "Authenticated",
+      "handler": "s.taskLessons",
+      "method": "GET",
+      "path": "/api/tasks/{id}/lessons",
+      "source": "server/server.go:877"
+    },
+    {
+      "auth": "Authenticated",
+      "handler": "s.extractTaskLessons",
+      "method": "POST",
+      "path": "/api/tasks/{id}/lessons/extract",
+      "source": "server/server.go:881"
+    },
+    {
+      "auth": "Authenticated",
+      "handler": "s.updateTaskLLMProfiles",
+      "method": "PUT",
+      "path": "/api/tasks/{id}/llm",
+      "source": "server/server.go:935"
+    },
+    {
+      "auth": "Authenticated",
+      "handler": "s.taskLLMResolutionHandler",
+      "method": "GET",
+      "path": "/api/tasks/{id}/llm/resolution",
+      "source": "server/server.go:936"
+    },
+    {
+      "auth": "Authenticated",
+      "handler": "s.taskOutcome",
+      "method": "GET",
+      "path": "/api/tasks/{id}/outcome",
+      "source": "server/server.go:875"
+    },
+    {
+      "auth": "Authenticated",
+      "handler": "s.retargetTaskHandler",
+      "method": "POST",
+      "path": "/api/tasks/{id}/retarget",
+      "source": "server/server.go:933"
+    },
+    {
+      "auth": "Authenticated",
+      "handler": "s.taskScopeList",
+      "method": "GET",
+      "path": "/api/tasks/{id}/scope",
+      "source": "server/server.go:921"
+    },
+    {
+      "auth": "Authenticated",
+      "handler": "s.taskScopeAdd",
+      "method": "POST",
+      "path": "/api/tasks/{id}/scope",
+      "source": "server/server.go:922"
+    },
+    {
+      "auth": "Authenticated",
+      "handler": "s.taskScopeDelete",
+      "method": "DELETE",
+      "path": "/api/tasks/{id}/scope/{sid}",
+      "source": "server/server.go:923"
+    },
+    {
+      "auth": "Authenticated",
+      "handler": "s.taskListTargetPins",
+      "method": "GET",
+      "path": "/api/tasks/{id}/target-pins",
+      "source": "server/server.go:890"
+    },
+    {
+      "auth": "Authenticated",
+      "handler": "s.taskRevokeTargetPin",
+      "method": "POST",
+      "path": "/api/tasks/{id}/target-pins/{pid}/revoke",
+      "source": "server/server.go:891"
+    },
+    {
+      "auth": "Authenticated",
+      "handler": "s.conversationTokens",
+      "method": "GET",
+      "path": "/api/tokens/conversations",
+      "source": "server/server.go:990"
+    },
+    {
+      "auth": "Authenticated",
+      "handler": "s.tokenDailyStats",
+      "method": "GET",
+      "path": "/api/tokens/daily",
+      "source": "server/server.go:989"
+    },
+    {
+      "auth": "Authenticated",
+      "handler": "s.pgUsageStats",
+      "method": "GET",
+      "path": "/api/tokens/usage",
+      "source": "server/server.go:991"
+    },
+    {
+      "auth": "Authenticated",
+      "handler": "s.pgListTools",
+      "method": "GET",
+      "path": "/api/tools",
+      "source": "server/server.go:1086"
+    },
+    {
+      "auth": "Authenticated",
+      "handler": "s.pgCreateCustomTool",
+      "method": "POST",
+      "path": "/api/tools/custom",
+      "source": "server/server.go:1088"
+    },
+    {
+      "auth": "Authenticated",
+      "handler": "s.pgTestCustomTool",
+      "method": "POST",
+      "path": "/api/tools/custom/test",
+      "source": "server/server.go:1089"
+    },
+    {
+      "auth": "Authenticated",
+      "handler": "s.pgDeleteCustomTool",
+      "method": "DELETE",
+      "path": "/api/tools/custom/{key}",
+      "source": "server/server.go:1091"
+    },
+    {
+      "auth": "Authenticated",
+      "handler": "s.pgUpdateCustomTool",
+      "method": "PUT",
+      "path": "/api/tools/custom/{key}",
+      "source": "server/server.go:1090"
+    },
+    {
+      "auth": "Authenticated",
+      "handler": "s.pgUpdateTool",
+      "method": "PUT",
+      "path": "/api/tools/{key}",
+      "source": "server/server.go:1087"
+    },
+    {
+      "auth": "Authenticated",
+      "handler": "s.pgResetTool",
+      "method": "POST",
+      "path": "/api/tools/{key}/reset",
+      "source": "server/server.go:1093"
+    },
+    {
+      "auth": "Authenticated",
+      "handler": "s.deleteTraffic",
+      "method": "DELETE",
+      "path": "/api/traffic",
+      "source": "server/server.go:997"
+    },
+    {
+      "auth": "Authenticated",
+      "handler": "s.getTraffic",
+      "method": "GET",
+      "path": "/api/traffic",
+      "source": "server/server.go:995"
+    },
+    {
+      "auth": "Authenticated",
+      "handler": "s.deleteAllTraffic",
+      "method": "DELETE",
+      "path": "/api/traffic/all",
+      "source": "server/server.go:999"
+    },
+    {
+      "auth": "Authenticated",
+      "handler": "s.getTrafficBlob",
+      "method": "GET",
+      "path": "/api/traffic/blob",
+      "source": "server/server.go:1003"
+    },
+    {
+      "auth": "Authenticated",
+      "handler": "s.getTrafficExchange",
+      "method": "GET",
+      "path": "/api/traffic/exchange",
+      "source": "server/server.go:1001"
+    },
+    {
+      "auth": "Authenticated",
+      "handler": "s.exportTrafficHAR",
+      "method": "GET",
+      "path": "/api/traffic/export/har",
+      "source": "server/server.go:1007"
+    },
+    {
+      "auth": "Authenticated",
+      "handler": "s.tamperListHooks",
+      "method": "GET",
+      "path": "/api/traffic/hooks",
+      "source": "server/server.go:1160"
+    },
+    {
+      "auth": "Authenticated",
+      "handler": "s.tamperCreateHook",
+      "method": "POST",
+      "path": "/api/traffic/hooks",
+      "source": "server/server.go:1161"
+    },
+    {
+      "auth": "Authenticated",
+      "handler": "s.tamperDryRunHook",
+      "method": "POST",
+      "path": "/api/traffic/hooks/dry-run",
+      "source": "server/server.go:1167"
+    },
+    {
+      "auth": "Authenticated",
+      "handler": "s.tamperDeleteHook",
+      "method": "DELETE",
+      "path": "/api/traffic/hooks/{id}",
+      "source": "server/server.go:1163"
+    },
+    {
+      "auth": "Authenticated",
+      "handler": "s.tamperUpdateHook",
+      "method": "PUT",
+      "path": "/api/traffic/hooks/{id}",
+      "source": "server/server.go:1162"
+    },
+    {
+      "auth": "Authenticated",
+      "handler": "s.tamperRollbackHook",
+      "method": "POST",
+      "path": "/api/traffic/hooks/{id}/rollback",
+      "source": "server/server.go:1166"
+    },
+    {
+      "auth": "Authenticated",
+      "handler": "s.tamperToggleHook",
+      "method": "POST",
+      "path": "/api/traffic/hooks/{id}/toggle",
+      "source": "server/server.go:1164"
+    },
+    {
+      "auth": "Authenticated",
+      "handler": "s.tamperListHookVersions",
+      "method": "GET",
+      "path": "/api/traffic/hooks/{id}/versions",
+      "source": "server/server.go:1165"
+    },
+    {
+      "auth": "Authenticated",
+      "handler": "s.deleteTrafficHosts",
+      "method": "DELETE",
+      "path": "/api/traffic/hosts",
+      "source": "server/server.go:998"
+    },
+    {
+      "auth": "Authenticated",
+      "handler": "s.getTrafficHosts",
+      "method": "GET",
+      "path": "/api/traffic/hosts",
+      "source": "server/server.go:996"
+    },
+    {
+      "auth": "Authenticated",
+      "handler": "s.importTrafficHAR",
+      "method": "POST",
+      "path": "/api/traffic/import/har",
+      "source": "server/server.go:1006"
+    },
+    {
+      "auth": "Authenticated",
+      "handler": "s.ingestTraffic",
+      "method": "POST",
+      "path": "/api/traffic/ingest",
+      "source": "server/server.go:1004"
+    },
+    {
+      "auth": "Authenticated",
+      "handler": "s.replayTraffic",
+      "method": "POST",
+      "path": "/api/traffic/replay",
+      "source": "server/server.go:1005"
+    },
+    {
+      "auth": "Authenticated",
+      "handler": "s.pruneTrafficRetention",
+      "method": "POST",
+      "path": "/api/traffic/retention/run",
+      "source": "server/server.go:1000"
+    },
+    {
+      "auth": "Authenticated",
+      "handler": "s.rewriteListRules",
+      "method": "GET",
+      "path": "/api/traffic/rewrite-rules",
+      "source": "server/server.go:1145"
+    },
+    {
+      "auth": "Authenticated",
+      "handler": "s.rewriteCreateRule",
+      "method": "POST",
+      "path": "/api/traffic/rewrite-rules",
+      "source": "server/server.go:1146"
+    },
+    {
+      "auth": "Authenticated",
+      "handler": "s.rewriteDeleteRule",
+      "method": "DELETE",
+      "path": "/api/traffic/rewrite-rules/{id}",
+      "source": "server/server.go:1148"
+    },
+    {
+      "auth": "Authenticated",
+      "handler": "s.rewriteUpdateRule",
+      "method": "PUT",
+      "path": "/api/traffic/rewrite-rules/{id}",
+      "source": "server/server.go:1147"
+    },
+    {
+      "auth": "Authenticated",
+      "handler": "s.rewriteToggleRule",
+      "method": "POST",
+      "path": "/api/traffic/rewrite-rules/{id}/toggle",
+      "source": "server/server.go:1149"
+    },
+    {
+      "auth": "Authenticated",
+      "handler": "s.getTrafficStream",
+      "method": "GET",
+      "path": "/api/traffic/stream",
+      "source": "server/server.go:1002"
+    },
+    {
+      "auth": "Authenticated",
+      "handler": "s.pgDeleteTrigger",
+      "method": "DELETE",
+      "path": "/api/triggers/{id}",
+      "source": "server/server.go:1079"
+    },
+    {
+      "auth": "Authenticated",
+      "handler": "s.pgUpdateTrigger",
+      "method": "PATCH",
+      "path": "/api/triggers/{id}",
+      "source": "server/server.go:1078"
+    },
+    {
+      "auth": "Authenticated",
+      "handler": "s.pgToggleSkillVisibility",
+      "method": "POST",
+      "path": "/api/visibility/skill/toggle",
+      "source": "server/server.go:1125"
+    },
+    {
+      "auth": "Authenticated",
+      "handler": "s.pgSkillVisibility",
+      "method": "GET",
+      "path": "/api/visibility/skill/{name}",
+      "source": "server/server.go:1124"
+    },
+    {
+      "auth": "Authenticated",
+      "handler": "s.pgToggleVisibility",
+      "method": "POST",
+      "path": "/api/visibility/toggle",
+      "source": "server/server.go:1122"
+    },
+    {
+      "auth": "Authenticated",
+      "handler": "s.pgResourceVisibility",
+      "method": "GET",
+      "path": "/api/visibility/{kind}/{id}",
+      "source": "server/server.go:1121"
+    },
+    {
+      "auth": "Authenticated",
+      "handler": "s.wsDelete",
+      "method": "DELETE",
+      "path": "/api/workspace/delete",
+      "source": "server/server.go:918"
+    },
+    {
+      "auth": "Authenticated",
+      "handler": "s.wsDownload",
+      "method": "GET",
+      "path": "/api/workspace/download",
+      "source": "server/server.go:919"
+    },
+    {
+      "auth": "Authenticated",
+      "handler": "s.wsList",
+      "method": "GET",
+      "path": "/api/workspace/list",
+      "source": "server/server.go:914"
+    },
+    {
+      "auth": "Authenticated",
+      "handler": "s.wsMkdir",
+      "method": "POST",
+      "path": "/api/workspace/mkdir",
+      "source": "server/server.go:917"
+    },
+    {
+      "auth": "Authenticated",
+      "handler": "s.wsRead",
+      "method": "GET",
+      "path": "/api/workspace/read",
+      "source": "server/server.go:915"
+    },
+    {
+      "auth": "Authenticated",
+      "handler": "s.wsUpload",
+      "method": "POST",
+      "path": "/api/workspace/upload",
+      "source": "server/server.go:920"
+    },
+    {
+      "auth": "Authenticated",
+      "handler": "s.wsWrite",
+      "method": "POST",
+      "path": "/api/workspace/write",
+      "source": "server/server.go:916"
+    }
+  ]
+}

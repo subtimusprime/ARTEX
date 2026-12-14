@@ -1,0 +1,55 @@
+{
+  "client_note": "mcphttp/client.go implements the MCP *client* (tools/list, tools/call) for third-party MCP servers, not the tool registry.",
+  "registered_tools": [
+    {
+      "description": "Check ARTEX server health, version, and build commit.",
+      "name": "artex_health",
+      "source": "cmd/artex-mcp-server/main.go:180"
+    },
+    {
+      "description": "List ARTEX penetration testing tasks and the active task ID.",
+      "name": "artex_list_tasks",
+      "source": "cmd/artex-mcp-server/main.go:186"
+    },
+    {
+      "description": "Get detailed metadata and status for a single ARTEX task.",
+      "name": "artex_get_task",
+      "source": "cmd/artex-mcp-server/main.go:192"
+    },
+    {
+      "description": "Create a new ARTEX task with a target description, goal, and optional task_mode ('goal' or 'coverage') and coverage_profile ('web_api', 'auth_access', 'recon_surface').",
+      "name": "artex_create_task",
+      "source": "cmd/artex-mcp-server/main.go:198"
+    },
+    {
+      "description": "List vulnerability findings, optionally filtered to a single task_id.",
+      "name": "artex_list_findings",
+      "source": "cmd/artex-mcp-server/main.go:210"
+    },
+    {
+      "description": "Get asset test coverage and coverage gaps for a task.",
+      "name": "artex_get_task_coverage",
+      "source": "cmd/artex-mcp-server/main.go:216"
+    },
+    {
+      "description": "Get the Active-SLAM coverage frontier report for a coverage-mode task.",
+      "name": "artex_get_task_frontier",
+      "source": "cmd/artex-mcp-server/main.go:222"
+    },
+    {
+      "description": "Get the applied sandbox egress allowlist and recent proxy decisions for a task.",
+      "name": "artex_get_task_egress",
+      "source": "cmd/artex-mcp-server/main.go:231"
+    },
+    {
+      "description": "Get the structured vulnerability report for a task.",
+      "name": "artex_get_task_report",
+      "source": "cmd/artex-mcp-server/main.go:237"
+    },
+    {
+      "description": "Start an independent vulnerability retest session for a finding.",
+      "name": "artex_start_finding_retest",
+      "source": "cmd/artex-mcp-server/main.go:243"
+    }
+  ]
+}

@@ -1,0 +1,242 @@
+{
+  "all_tables": [
+    "activity_outbox",
+    "chat_bridge_approvals",
+    "chat_bridge_chats",
+    "chat_bridges",
+    "coverage_frontier",
+    "llm_context",
+    "llm_records",
+    "llm_usage",
+    "planner_progress",
+    "proxy_pool",
+    "task_dreamer_activity",
+    "task_dreamer_batches",
+    "task_dreamer_state",
+    "task_scope_egress",
+    "traffic_rewrite_rules",
+    "traffic_tamper_hook_versions",
+    "traffic_tamper_hooks",
+    "user_identities",
+    "user_sessions",
+    "users"
+  ],
+  "migration_count": 35,
+  "migrations": [
+    {
+      "file": "0001_llm_records.sql",
+      "statements": 8,
+      "tables_created": [
+        "llm_records"
+      ]
+    },
+    {
+      "file": "0002_llm_usage.sql",
+      "statements": 4,
+      "tables_created": [
+        "llm_usage"
+      ]
+    },
+    {
+      "file": "0003_task_scope_icp_index.sql",
+      "statements": 1,
+      "tables_created": []
+    },
+    {
+      "file": "0004_llm_usage_ts_index.sql",
+      "statements": 3,
+      "tables_created": []
+    },
+    {
+      "file": "0005_traffic_rewrite_rules.sql",
+      "statements": 3,
+      "tables_created": [
+        "traffic_rewrite_rules"
+      ]
+    },
+    {
+      "file": "0006_activity_outbox.sql",
+      "statements": 2,
+      "tables_created": [
+        "activity_outbox"
+      ]
+    },
+    {
+      "file": "0007_finding_report_state.sql",
+      "statements": 2,
+      "tables_created": []
+    },
+    {
+      "file": "0008_traffic_evidence_rewrite_flag.sql",
+      "statements": 2,
+      "tables_created": []
+    },
+    {
+      "file": "0009_llm_context.sql",
+      "statements": 4,
+      "tables_created": [
+        "llm_context"
+      ]
+    },
+    {
+      "file": "0010_dashboard_usage_indexes.sql",
+      "statements": 4,
+      "tables_created": []
+    },
+    {
+      "file": "0011_traffic_tamper_hooks.sql",
+      "statements": 5,
+      "tables_created": [
+        "traffic_tamper_hook_versions",
+        "traffic_tamper_hooks"
+      ]
+    },
+    {
+      "file": "0012_lesson_withdrawn.sql",
+      "statements": 1,
+      "tables_created": []
+    },
+    {
+      "file": "0013_lesson_evidence_history.sql",
+      "statements": 6,
+      "tables_created": []
+    },
+    {
+      "file": "0014_bedrock_gateway_profiles.sql",
+      "statements": 4,
+      "tables_created": []
+    },
+    {
+      "file": "0015_chat_bridges.sql",
+      "statements": 2,
+      "tables_created": [
+        "chat_bridges"
+      ]
+    },
+    {
+      "file": "0016_chat_bridge_access.sql",
+      "statements": 3,
+      "tables_created": [
+        "chat_bridge_chats"
+      ]
+    },
+    {
+      "file": "0017_legacy_fact_capture_provenance.sql",
+      "statements": 3,
+      "tables_created": []
+    },
+    {
+      "file": "0018_chat_bridge_share_text.sql",
+      "statements": 1,
+      "tables_created": []
+    },
+    {
+      "file": "0019_chat_bridge_approvals.sql",
+      "statements": 3,
+      "tables_created": [
+        "chat_bridge_approvals"
+      ]
+    },
+    {
+      "file": "0020_chat_bridge_chat_type_backfill.sql",
+      "statements": 3,
+      "tables_created": []
+    },
+    {
+      "file": "0021_planner_progress.sql",
+      "statements": 4,
+      "tables_created": [
+        "planner_progress"
+      ]
+    },
+    {
+      "file": "0022_target_gate_backfill.sql",
+      "statements": 2,
+      "tables_created": []
+    },
+    {
+      "file": "0023_task_scope_operator_approval.sql",
+      "statements": 3,
+      "tables_created": []
+    },
+    {
+      "file": "0024_task_scope_egress.sql",
+      "statements": 9,
+      "tables_created": [
+        "task_scope_egress"
+      ]
+    },
+    {
+      "file": "0025_company_scope_approved.sql",
+      "statements": 3,
+      "tables_created": []
+    },
+    {
+      "file": "0026_asset_intercept_domain_suffix.sql",
+      "statements": 6,
+      "tables_created": []
+    },
+    {
+      "file": "0027_intercept_pending_summary.sql",
+      "statements": 2,
+      "tables_created": []
+    },
+    {
+      "file": "0028_proxy_pool.sql",
+      "statements": 7,
+      "tables_created": [
+        "proxy_pool"
+      ]
+    },
+    {
+      "file": "0029_users.sql",
+      "statements": 10,
+      "tables_created": [
+        "user_identities",
+        "user_sessions",
+        "users"
+      ]
+    },
+    {
+      "file": "0030_coverage_mode_frontier.sql",
+      "statements": 7,
+      "tables_created": [
+        "coverage_frontier"
+      ]
+    },
+    {
+      "file": "0031_task_turbo.sql",
+      "statements": 1,
+      "tables_created": []
+    },
+    {
+      "file": "0032_dreamer_candidates.sql",
+      "statements": 2,
+      "tables_created": [
+        "task_dreamer_batches"
+      ]
+    },
+    {
+      "file": "0033_coverage_frontier_asset_index.sql",
+      "statements": 1,
+      "tables_created": []
+    },
+    {
+      "file": "0034_dreamer_background.sql",
+      "statements": 2,
+      "tables_created": [
+        "task_dreamer_activity",
+        "task_dreamer_state"
+      ]
+    },
+    {
+      "file": "0035_dreamer_controls.sql",
+      "statements": 7,
+      "tables_created": []
+    }
+  ],
+  "migrations_dir": "db/migrations",
+  "non_migration_sql": [
+    "db/schema.sql"
+  ]
+}

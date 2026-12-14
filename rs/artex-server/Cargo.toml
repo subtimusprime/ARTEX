@@ -1,0 +1,6 @@
+[package]
+name = "artex-server"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+

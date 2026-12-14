@@ -1,0 +1,50 @@
+{
+  "notes": [
+    "server/server.go",
+    "server/server_mgmt.go",
+    "server/sharedbrowser_api.go",
+    "server/side_questions.go"
+  ],
+  "path_prefix": [
+    {
+      "evidence": "server/sharedbrowser_cdp_proxy.go:99-102 (CutPrefix /cdp/), :38 gorilla upgrader",
+      "prefix": "/cdp/{token}/...",
+      "protocol": "websocket"
+    }
+  ],
+  "sse": [
+    {
+      "auth": "Authenticated",
+      "evidence": "server/sharedbrowser_api.go:text/event-stream",
+      "handler": "s.browserStream",
+      "method": "GET",
+      "path": "/api/browser/stream",
+      "source": "server/sharedbrowser_api.go:27"
+    },
+    {
+      "auth": "Authenticated",
+      "evidence": "server/side_questions.go:text/event-stream",
+      "handler": "s.sideEvents",
+      "method": "GET",
+      "path": "/api/side-questions/{requestID}/events",
+      "source": "server/side_questions.go:285"
+    },
+    {
+      "auth": "Authenticated",
+      "evidence": "server/server.go:text/event-stream",
+      "handler": "s.streamActivity",
+      "method": "GET",
+      "path": "/api/exploration/activity/stream",
+      "source": "server/server.go:986"
+    },
+    {
+      "auth": "Authenticated",
+      "evidence": "server/server.go:text/event-stream",
+      "handler": "s.streamLogs",
+      "method": "GET",
+      "path": "/api/logs/stream",
+      "source": "server/server.go:860"
+    }
+  ],
+  "websocket": []
+}

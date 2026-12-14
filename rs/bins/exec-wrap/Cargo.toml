@@ -1,0 +1,9 @@
+[package]
+name = "artex-exec-wrap-bin"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+
+[[bin]]
+name = "artex-exec-wrap"
+path = "src/main.rs"

@@ -1,0 +1,10 @@
+{
+  "honesty_note": "Non-test tree shows no literal exec.Command(\"nmap\"|\"sqlmap\"|\"ffuf\",...) outside cmd/artex-nmap; tool argv is assembled dynamically (sandboxed). Map exact invocation formats during P4/P5 porting before claiming parity.",
+  "invocation_sites": [
+    {
+      "argv_tokens_nearby": [],
+      "source": "cmd/artex-nmap/main.go",
+      "tool": "nmap-shim"
+    }
+  ]
+}

@@ -1,0 +1,9 @@
+[package]
+name = "artex-mcp-bridge-bin"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+
+[[bin]]
+name = "artex-mcp-bridge"
+path = "src/main.rs"

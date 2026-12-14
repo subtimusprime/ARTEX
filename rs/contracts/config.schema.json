@@ -1,0 +1,66 @@
+{
+  "schema": {
+    "properties": {
+      "_comment": {
+        "type": "string"
+      },
+      "_comment_database": {
+        "type": "string"
+      },
+      "_comment_database_dsn": {
+        "type": "string"
+      },
+      "_comment_skill_dir": {
+        "type": "string"
+      },
+      "_comment_task_user_agents": {
+        "type": "string"
+      },
+      "_example_database_dsn": {
+        "properties": {
+          "database": {
+            "properties": {
+              "dsn": {
+                "type": "string"
+              }
+            },
+            "type": "object"
+          }
+        },
+        "type": "object"
+      },
+      "database": {
+        "properties": {
+          "dbname": {
+            "type": "string"
+          },
+          "host": {
+            "type": "string"
+          },
+          "password": {
+            "type": "string"
+          },
+          "port": {
+            "type": "integer"
+          },
+          "sslmode": {
+            "type": "string"
+          },
+          "user": {
+            "type": "string"
+          }
+        },
+        "type": "object"
+      },
+      "skill_dir": {
+        "type": "string"
+      },
+      "task_user_agents": {
+        "properties": {},
+        "type": "object"
+      }
+    },
+    "type": "object"
+  },
+  "source": "config.example.json"
+}

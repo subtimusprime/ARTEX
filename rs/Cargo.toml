@@ -1,0 +1,39 @@
+[workspace]
+resolver = "2"
+members = [
+    "artex-core",
+    "artex-db",
+    "artex-config",
+    "artex-notify",
+    "artex-llm",
+    "artex-egress",
+    "artex-evidence",
+    "artex-guard",
+    "artex-enrich",
+    "artex-report",
+    "artex-chatbridge",
+    "artex-archivestore",
+    "artex-mcp",
+    "artex-traffic",
+    "artex-intercept",
+    "artex-sandbox",
+    "artex-agent",
+    "artex-server",
+    "bins/runner",
+    "bins/exec-wrap",
+    "bins/nmap-shim",
+    "bins/egress-proxy",
+    "bins/artex-main",
+    "bins/mcp-server",
+    "bins/mcp-bridge",
+    "bins/evidence-verify",
+    "bins/archive-check",
+]
+
+[workspace.package]
+version = "0.1.0"
+edition = "2021"
+license = "AGPL-3.0-only"
+
+[workspace.lints.clippy]
+unused = "deny"

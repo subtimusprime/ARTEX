@@ -1,0 +1,9 @@
+[package]
+name = "artex-nmap-bin"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+
+[[bin]]
+name = "artex-nmap"
+path = "src/main.rs"
