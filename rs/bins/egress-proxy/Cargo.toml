@@ -7,3 +7,6 @@ license.workspace = true
 [[bin]]
 name = "artex-egress-proxy"
 path = "src/main.rs"
+
+[lints]
+workspace = true
